@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>DhanSetu · DBT Rescue Agent</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app">
+    <aside class="side">
+      <div class="brand">
+        <div class="logo" aria-hidden="true">
+          <svg viewBox="0 0 32 32"><path d="M6 22c4-9 16-9 20 0" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><circle cx="16" cy="11" r="3.2" fill="currentColor"/></svg>
+        </div>
+        <div>
+          <div class="brand-name">DhanSetu</div>
+          <div class="brand-sub">DBT Rescue Agent</div>
+        </div>
+      </div>
+
+      <div class="ctx">
+        <div class="ctx-label">District · Scheme</div>
+        <div class="ctx-val">Khordha · Post-matric scholarship</div>
+        <div class="ctx-who"><span class="avatar">DW</span> District Welfare Officer</div>
+      </div>
+
+      <nav class="nav" id="nav">
+        <button data-view="console" class="active"><span class="ico">◆</span>Run console <kbd>1</kbd></button>
+        <button data-view="report"><span class="ico">▤</span>Morning report <kbd>2</kbd></button>
+        <button data-view="memory"><span class="ico">◎</span>Memory &amp; audit <kbd>3</kbd></button>
+      </nav>
+
+      <div class="caps">
+        <div class="caps-title">TrueForge capabilities in this run</div>
+        <ul id="caps">
+          <li data-cap="approval">Tool Approval</li>
+          <li data-cap="subagents">Sub-agents</li>
+          <li data-cap="memory">Memory</li>
+          <li data-cap="context">Context engineering</li>
+          <li data-cap="mcp">MCP tools &amp; Skills</li>
+          <li data-cap="sandbox">Sandboxed code</li>
+        </ul>
+      </div>
+
+      <div class="side-foot">Synthetic data only · Code Relay 5.0 · Team Sheeshmahal</div>
+    </aside>
+
+    <main class="main" id="main"></main>
+  </div>
+
+  <div class="drawer-backdrop" id="backdrop"></div>
+  <aside class="drawer" id="drawer" aria-hidden="true"></aside>
+  <div class="toasts" id="toasts"></div>
+
+  <script src="engine.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
