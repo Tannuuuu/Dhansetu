@@ -11,6 +11,7 @@
 ![No keys](https://img.shields.io/badge/API_keys-zero-1C2238?style=flat-square)
 ![Data](https://img.shields.io/badge/data-100%25_synthetic-1C2238?style=flat-square)
 ![Stack](https://img.shields.io/badge/vanilla-HTML_·_CSS_·_JS-1C2238?style=flat-square)
+[![Live on Vercel](https://img.shields.io/badge/live-dhansetu--drab.vercel.app-000000?style=flat-square&logo=vercel)](https://dhansetu-drab.vercel.app)
 
 ### 🌐 [**Try it live → dhansetu-drab.vercel.app**](https://dhansetu-drab.vercel.app)
 
@@ -285,6 +286,8 @@ One accent for action (crimson), one for structure (navy). Motion only ever expl
 ### 👥 Team Sheeshmahal · Birla Institute of Technology, Mesra
 
 **Tanisha Choudhary** (Team Lead) · **Manas Ranjan**
+
+🌐 [Live demo](https://dhansetu-drab.vercel.app) · ▶️ [Video](https://drive.google.com/drive/folders/1SEte0RDj9odj1Be4L1eQqdp7opGH-vRl?usp=sharing) · 📄 Pitch deck submitted on Unstop
 
 *Built for Code Relay 5.0 · Web2 · Agentic AI & Automation × TrueFoundry*
 
