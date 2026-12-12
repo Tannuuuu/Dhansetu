@@ -12,6 +12,8 @@
 ![Data](https://img.shields.io/badge/data-100%25_synthetic-1C2238?style=flat-square)
 ![Stack](https://img.shields.io/badge/vanilla-HTML_·_CSS_·_JS-1C2238?style=flat-square)
 
+### 🌐 [**Try it live → dhansetu-drab.vercel.app**](https://dhansetu-drab.vercel.app)
+
 **[▶️ Watch the 2:42 demo](https://drive.google.com/drive/folders/1SEte0RDj9odj1Be4L1eQqdp7opGH-vRl?usp=sharing)** · **[🚀 Run it in 10 seconds](#-run-it-in-10-seconds)** · **[🧠 Architecture](#-architecture)** · **[🛡️ Failure drills](#%EF%B8%8F-failure-drills-we-break-it-on-purpose)**
 
 <img src="docs/console.jpg" alt="DhanSetu run console mid-run" width="900">
@@ -190,7 +192,7 @@ stateDiagram-v2
 
 ## 🚀 Run it in 10 seconds
 
-No install. No keys. No build step.
+No install. No keys. No build step. Or skip all of this and open the **[live deployment](https://dhansetu-drab.vercel.app)**.
 
 ```bash
 git clone https://github.com/Tannuuuu/Dhansetu.git
