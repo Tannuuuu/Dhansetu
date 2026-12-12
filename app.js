@@ -28,11 +28,12 @@
   ];
 
   const S = {
-    view: 'console', phase: 'idle', steps: STEPS.map(() => ''), opts: { n: 1212, ifscDown: false, dup: false, speed: 1 },
+    view: 'console', phase: 'idle', steps: STEPS.map(() => ''), opts: { n: 1212, ifscDown: false, dup: false, speed: Number(new URLSearchParams(location.search).get('speed')) || 1 },
     t0: 0, trace: [], kpi: { stuck: 0, ben: 0, ready: 0, judge: 0, unver: 0 }, causes: null,
     agents: Object.fromEntries(AGENTS.map(a => [a.k, 'idle'])), caps: new Set(), run: null, audit: [],
     memory: E.loadMemory(), report: null, tab: 'actions', runNo: null, halt: null,
   };
+  window.__DS = S;
   const wait = ms => new Promise(r => setTimeout(r, ms / S.opts.speed));
 
   // ------------------------------------------------------------------ utils
